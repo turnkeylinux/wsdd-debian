@@ -1,0 +1,2 @@
+# Stop lintian complaining about a valid wnpp ITP bub number
+wsdd binary: improbable-bug-number-in-closes

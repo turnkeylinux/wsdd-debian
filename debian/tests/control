@@ -1,0 +1,5 @@
+Tests: regressions
+Depends:
+ python3 (>= 3.11),
+ netcat,
+ @

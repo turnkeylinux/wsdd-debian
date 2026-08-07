@@ -1,0 +1,8 @@
+#!/bin/bash
+
+cp -r ./test/regressions/ "$AUTOPKGTEST_TMP/"
+cd "$AUTOPKGTEST_TMP/regressions"
+
+sed -i '/^export WSDD_SCRIPT=/ s#=".*"#=/usr/bin/wsdd#' ./run-regressions.sh
+
+./run-regressions.sh

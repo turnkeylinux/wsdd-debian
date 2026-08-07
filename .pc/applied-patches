@@ -1,0 +1,4 @@
+wsdd-0.8-setup-py.patch
+wsdd-fix-manpages3.patch
+Always-test-against-the-system-version-of-python3.patch
+Correctly-escape-command-in-manpage.patch
